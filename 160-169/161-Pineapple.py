@@ -6,3 +6,9 @@ for x in range(5):
             pydle(x, y, "", "white")
         else:
             pydle(x, y, "", "orange" if x < [0, 2, 4, 5][y - 1] else "yellow")
+
+# 🟩🟩⬜⬜⬜
+# 🟩🟨🟨🟨⬜
+# ⬜🟧🟨🟨🟨
+# ⬜🟧🟧🟧🟨
+# ⬜⬜🟧🟧🟧
