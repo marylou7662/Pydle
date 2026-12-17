@@ -1,2 +1,2 @@
 # Pydle
-Some solutions from pydle.net :)
+Some solutions for pydle.net :)
