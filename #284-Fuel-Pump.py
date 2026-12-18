@@ -7,7 +7,7 @@ for i in range(25):
          "10" if i==12 else
          "‖" if i in [14,19] else
          "U" if i==24 else "",
-          "black" if i in [0,3,4] else
+          "0" if i in [0,3,4] else
           "zinc" if i in [6,7,11,12] else
           "gray" if i in [9,14,19,24] else
           "red")
