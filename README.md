@@ -27,7 +27,7 @@ for i in range(25):
     pydle(
         i % 5,
         i // 5,
-        "special" * (i == x) or "",
+        "special" * (i == x),
         "colour1" * (i in [x, y, z]) or
         "colour2"
     )
