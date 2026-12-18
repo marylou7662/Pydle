@@ -1,15 +1,15 @@
 for i in range(25):
     pydle(i%5,i//5, 
-         "$" if i==6 else
-         "50" if i==7 else
-         "╲" if i==9 else
-         "00" if i==11 else
-         "10" if i==12 else
-         "‖" if i in [14,19] else
-         "U" if i==24 else "",
-          "0" if i in [0,3,4] else
-          "zinc" if i in [6,7,11,12] else
-          "gray" if i in [9,14,19,24] else
+         "$"*(i==6) or
+         "50"*(i==7) or
+         "╲"*(i==9) or
+         "00"*(i==11) or
+         "10"*(i==12) or
+         "‖"*(i in [14,19]) or
+         "U"*(i==24) or "",
+          "0"*(i in [0,3,4]) or
+          "zinc"*(i in [6,7,11,12]) or
+          "gray"*(i in [9,14,19,24]) or
           "red")
 
 # ⬛🟥🟥⬛⬛
